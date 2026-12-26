@@ -7,35 +7,51 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
-    background: #fbf7f0;
-    color: #2b2622;
+    background: linear-gradient(160deg, #f7e8e6 0%, #fdf8f5 45%, #efe9f2 100%);
+    color: #3b2f2f;
     font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
-    line-height: 2.0;
+    line-height: 2.05;
     font-size: 19px;
     -webkit-text-size-adjust: 100%;
+    padding: 22px 14px 34px;
   }
-  .page {
+  .paper {
     max-width: 640px;
     margin: 0 auto;
-    padding: 56px 28px 72px;
+    background: #fffdfb;
+    border: 1px solid #c9a39a;
+    outline: 1px solid #e5cfc9;
+    outline-offset: 6px;
+    box-shadow: 0 14px 44px rgba(150, 110, 105, .18);
+    padding: 52px 30px 60px;
   }
+  .ornament {
+    display: flex; align-items: center; gap: 12px;
+    margin: 2px auto 36px; max-width: 300px;
+  }
+  .ornament .line { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, #b76e79); }
+  .ornament .line.r { background: linear-gradient(90deg, #b76e79, transparent); }
+  .ornament .dia {
+    width: 9px; height: 9px; background: #b76e79;
+    transform: rotate(45deg); flex: none;
+  }
+  .ornament .libra { color: #b76e79; font-size: 19px; line-height: 1; flex: none; }
   h1 {
     font-size: 22px;
     font-weight: 600;
-    margin-bottom: 34px;
-    letter-spacing: 0.02em;
+    margin-bottom: 32px;
+    letter-spacing: 0.03em;
+    color: #4a3532;
   }
   p { margin-bottom: 30px; text-align: justify; }
-  .sign {
-    margin-top: 48px;
-    text-align: right;
-    line-height: 1.9;
-  }
+  .sign { margin-top: 46px; text-align: right; line-height: 1.9; color: #4a3532; }
   .sign p { margin-bottom: 0; text-align: right; }
+  .foot-ornament { margin: 40px auto 0; }
 </style>
 </head>
 <body>
-<div class="page">
+<div class="paper">
+  <div class="ornament"><span class="line"></span><span class="dia"></span><span class="libra">&#9806;</span><span class="dia"></span><span class="line r"></span></div>
   <h1>曉曉：</h1>
 
   <p>2027 新年快樂。新年的第一個祝福，我還是決定給那位最重要的人。妳知道我一給妳寫信就停不下來，那就請妳再包容我多囉唆幾句。</p>
@@ -54,6 +70,7 @@
     <p>Steven</p>
     <p>2027 年 1 月 1 日</p>
   </div>
+  <div class="ornament foot-ornament"><span class="line"></span><span class="dia"></span><span class="line r"></span></div>
 </div>
 </body>
 </html>
